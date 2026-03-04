@@ -131,7 +131,7 @@ class _photoPageState extends State<photoPage> {
 
                   SizedBox(height: 20,),
 
-                  //See More Button
+                  //See More Button Section
                   SizedBox(
                     width: double.infinity,
                     child: OutlinedButton(
