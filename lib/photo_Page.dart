@@ -46,7 +46,7 @@ class _photoPageState extends State<photoPage> {
 
                   SizedBox(height: 15,),
 
-                  //Sub Head Title
+                  //Sub Head Title  .
                   Align(
                     alignment: Alignment.topLeft,
                     child: Text("What's New Today",
