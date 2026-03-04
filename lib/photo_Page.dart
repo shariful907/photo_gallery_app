@@ -56,7 +56,7 @@ class _photoPageState extends State<photoPage> {
 
                   SizedBox(height: 15,),
 
-                  //Recent Image
+                  //Recent Image Section
                   ClipRRect(
                     borderRadius: BorderRadius.circular(12),
                     child: Image.network(
@@ -143,9 +143,10 @@ class _photoPageState extends State<photoPage> {
                             borderRadius: BorderRadius.circular(10),
                           ),
                         ),
-                        child: Text("SEE MORE",
-                        style: AppTextStyle.subHeadBrowseSeeMoreBlack13
-                        )
+                        child:
+                        Text("SEE MORE",
+                              style: AppTextStyle.subHeadBrowseSeeMoreBlack13
+                            )
                     ),
                   )
                 ],
