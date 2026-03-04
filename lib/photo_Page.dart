@@ -56,7 +56,7 @@ class _photoPageState extends State<photoPage> {
 
                   SizedBox(height: 15,),
 
-                  //Recent Image Section
+                  //Recent Image
                   ClipRRect(
                     borderRadius: BorderRadius.circular(12),
                     child: Image.network(
